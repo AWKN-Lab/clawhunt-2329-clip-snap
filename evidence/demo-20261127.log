@@ -1,0 +1,19 @@
+{
+  "clip_id": "demo-1",
+  "rank": 1,
+  "raw_start_ms": 9000,
+  "raw_end_ms": 30000,
+  "start_ms": 8000,
+  "end_ms": 40000,
+  "duration_ms": 32000,
+  "discard_reason": null,
+  "subtitle_lines": [
+    {
+      "text": "欢迎来到",
+      "start_ms": 8000,
+      "end_ms": 12000
+    }
+  ],
+  "status": "kept"
+}
+WRITE: ip_output_versions id=1 output_type=clip_script
